@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Bhavika ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe1e8, #fff0f3, #ffd6df);
+    font-family: 'Georgia', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #713b4b;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    color: #aa687b;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    color: #a83d60;
+}
+
+.intro {
+    font-size: 15px;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.calendar {
+    background: #fff8f8;
+    border: 2px solid #eab0bf;
+    border-radius: 25px;
+    padding: 18px;
+    box-shadow: 0 15px 40px #a83d6025;
+}
+
+.door {
+    background: linear-gradient(145deg, #d75d7e, #a83259);
+    border-radius: 18px;
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+    border: 3px solid #f8c7d3;
+    box-shadow: inset 0 0 20px #ffffff20;
+}
+
+.door:hover {
+    transform: scale(1.02);
+}
+
+.door-number {
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.door-text {
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+.gift {
+    font-size: 40px;
+    margin-top: 15px;
+}
+
+.reasons {
+    display: none;
+    text-align: left;
+    padding: 10px 5px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.reasons h2 {
+    text-align: center;
+    color: #a83259;
+    margin-bottom: 22px;
+    font-size: 25px;
+}
+
+.reason {
+    background: #fff0f3;
+    padding: 13px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.reason span {
+    font-weight: bold;
+    color: #c34c70;
+    margin-right: 6px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+button {
+    border: none;
+    background: #a83259;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    margin-top: 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #812541;
+}
+
+.heart {
+    color: #d34b70;
+    font-size: 22px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="subtitle">A little something for you</div>
+
+    <h1>Bhavika ❤️</h1>
+
+    <p class="intro">
+        I've got a little surprise for you.<br>
+        There's just one door to open...
+    </p>
+
+    <div class="calendar">
+
+        <div class="door" id="door" onclick="openGift()">
+            <div class="door-number">01</div>
+            <div class="door-text">A little box of love</div>
+            <div class="gift">🎁</div>
+            <p style="font-size:12px; margin-top:15px;">
+                Tap to open ❤️
+            </p>
+        </div>
+
+        <div class="reasons" id="reasons">
+
+            <h2>10 Reasons Why I Love You ❤️</h2>
+
+            <div class="reason"><span>01.</span> Obviously, your boobs. 😂❤️</div>
+
+            <div class="reason"><span>02.</span> The way you treat people, especially your friends. I genuinely love that about you.</div>
+
+            <div class="reason"><span>03.</span> Your dressing sense and the way you carry yourself.</div>
+
+            <div class="reason"><span>04.</span> The way you are so kind and caring towards me.</div>
+
+            <div class="reason"><span>05.</span> How you're always ready to try new things and do crazy stuff with me.</div>
+
+            <div class="reason"><span>06.</span> The way you support me and stand by me.</div>
+
+            <div class="reason"><span>07.</span> The affection you show me, your hugs, kisses and all the little things.</div>
+
+            <div class="reason"><span>08.</span> The way we connect sexually and how passionate things get between us. 🥵</div>
+
+            <div class="reason"><span>09.</span> The way you express yourself and tell me what's going on in that head of yours.</div>
+
+            <div class="reason"><span>10.</span> The way you take care of me and make me feel loved.</div>
+
+            <div class="footer">
+                And honestly, there's so much more I love about you,
+                but these are the first 10 that came to my mind.
+
+                <br><br>
+                <span class="heart">♥ ♥ ♥</span>
+                <br>
+                Yours ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="footer">
+        Made with love, just for Bhavika 💗
+    </p>
+
+</div>
+
+<script>
+function openGift() {
+    document.getElementById("door").style.display = "none";
+
+    const reasons = document.getElementById("reasons");
+    reasons.style.display = "block";
+}
+</script>
+
+</body>
+</html>
